@@ -44,9 +44,6 @@ class Main {
                 int nr = r + dr[i];
                 int nc = c + dc[i];
                 while(nr >= 0 && nc >= 0 && nr < H && nc < W && maps[nr][nc] != '*'){
-                    if(visited[nr][nc] && dis[nr][nc] < count){
-                        break;
-                    }
                     
                     if(!visited[nr][nc]){
                         if(maps[nr][nc] == 'C'){
